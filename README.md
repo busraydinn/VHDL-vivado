@@ -1,37 +1,32 @@
-# 📌 VHDL Öğrenme Projeleri (Vivado)
+<h1 align="center">VHDL  Vivado</h1> 
+<div align="center">
+<img width="45" height="45"  alt="vivado" src="https://github.com/user-attachments/assets/94f1e7bd-2a68-466c-9640-b74cc3136755" />
+<img width="45" height="45" alt="xlinx" src="https://github.com/user-attachments/assets/456018f9-4f53-47a4-9fb1-c2a88861b4c3" />
+</div>
 
-Bu repository, **Xilinx Vivado** kullanarak VHDL ile geliştirdiğim dijital tasarım modüllerini içermektedir.  
-Amacım öğrenme sürecimi dokümante etmek ve tekrar kullanılabilir bir RTL tasarım arşivi oluşturmaktır.
+Bu repository, **Xilinx Vivado** kullanarak VHDL ile geliştirdiğim dijital tasarım modüllerini içermektedir. 
 
----
-
-## 🛠 Kullanılan Araçlar
-
-- **Donanım Tanımlama Dili:** VHDL
-- **Geliştirme Ortamı:** Xilinx Vivado
-- **Simülasyon Aracı:** Vivado Simulator
-
-
----
+```text
+Donanım Tanımlama Dili: VHDL
+Geliştirme Ortamı: Xilinx Vivado
+Simülasyon Aracı: Vivado Simulator
+```
 
 ## 📂 Proje Yapısı Şuan İçin : 
 
 ```
 .
-├── UART_TX/
-│   ├── uart_tx.vhd
-│   ├── uart_tx_tb.vhd
-│
+├── UART/
+│   ├── README.md
+│   ├── uart_tx.vhd│
 ├── HalfAdder/
+│   ├── README.md
 │   ├── half_adder.vhd
 │   ├── half_adder_tb.vhd
 │
 └── README.md
 ```
-
 ---
-
-
 ## 🎯 Bu Repository'nin Amacı
 
 - VHDL ile RTL tasarım pratiği yapmak
@@ -40,9 +35,8 @@ Amacım öğrenme sürecimi dokümante etmek ve tekrar kullanılabilir bir RTL t
 - FPGA tasarım portföyü oluşturmak
 - Gömülü donanım sistemleri için altyapı oluşturmak
 ---
-
 ## 🚀 Planlanan Modüller
-
+- UART Verici (UART-TX)
 - UART Alıcı (UART_RX)
 - Tam UART (TX + RX)
 - SPI Master
@@ -51,12 +45,8 @@ Amacım öğrenme sürecimi dokümante etmek ve tekrar kullanılabilir bir RTL t
 - FIFO Buffer
 - Gelişmiş Testbench yapıları
 - Timing Constraint örnekleri
-
 ---
-
-## ▶️ Kullanım
-1. Vivado'yu açın  
-2. İlgili modülü projeye ekleyin  
-3. Simülasyon veya sentez işlemini gerçekleştirin  
+## Vivado Hakkında Daha Fazla Bilgi 👇
+<a href="https://www.amd.com/en/support/downloads/adaptive-socs-and-fpgas/development-tools/2026-2.html" target="_blank"><img width="50" height="50" alt="vivado" src="https://github.com/user-attachments/assets/94f1e7bd-2a68-466c-9640-b74cc3136755" /></a>
 
 ---
